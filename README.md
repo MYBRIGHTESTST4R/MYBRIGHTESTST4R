@@ -15,7 +15,7 @@
   <summary> <p align="center"> $\color{#81C3E3}{\textsf{⋅˚₊‧ ଳ ‧₊˚ ⋅}}$ </summary>
   
   <div align="center">
-    <a href="https://github.com/marvelous-pt"><sub>Marvelous Pt(×2)</sub></a> <a href="https://github.com/THE-TEMPIST"><sub>The Tempist</sub></a> <a href="https://github.com/pt-everypony"><sub>Pt Everypony</sub></a> <a href="https://github.com/juminotown"><sub>Juminotown</sub></a> <a href="https://github.com/knox-event"><sub>Knox Event</sub></a> <a href="https://github.com/pony-town-nominations"><sub>Ponytown Nominations</sub></a> <a href=https://github.com/pt-fandom><sub>Pt Fandom</sub></a> <a href="https://github.com/PT-OF-CHRISTMAS"><sub>Pt of Christmas(×2)</sub></a>
+    <a href="https://github.com/marvelous-pt"><sub>Marvelous Pt(×2)</sub></a> <a href="https://github.com/THE-TEMPIST"><sub>The Tempist</sub></a> <a href="https://github.com/pt-everypony"><sub>Pt Everypony(×2)</sub></a> <a href="https://github.com/juminotown"><sub>Juminotown</sub></a> <a href="https://github.com/knox-event"><sub>Knox Event</sub></a> <a href="https://github.com/pony-town-nominations"><sub>Ponytown Nominations</sub></a> <a href=https://github.com/pt-fandom><sub>Pt Fandom</sub></a> <a href="https://github.com/PT-OF-CHRISTMAS"><sub>Pt of Christmas(×2)</sub></a>
     
 </details>
 
